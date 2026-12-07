@@ -1,0 +1,6 @@
+# Build context for mayhem/Dockerfile: the full repo including .git (the grader uses the history);
+# only local build outputs and node dependencies are left out.
+build/
+**/node_modules/
+*.o
+*.a

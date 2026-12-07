@@ -1,0 +1,9 @@
+project: savantenvs/LCUI
+target: text_style_tag
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/text_style_tag/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_text_style_tag
+    libfuzzer: true
+    timeout: 5

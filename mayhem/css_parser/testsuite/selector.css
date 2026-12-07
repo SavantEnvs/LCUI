@@ -1,0 +1,4 @@
+button.primary:hover #main > .item
+.a.b.c { color: #fff; width: 10px; }
+button.primary:hover { display: block; margin: 1px 2px; }
+#main > .item { flex: 1 1 auto; }

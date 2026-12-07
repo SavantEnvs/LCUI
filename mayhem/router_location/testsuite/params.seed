@@ -1,0 +1,4 @@
+/user/profile
+/repos/root/example/issues
+/files/*
+/repos/root/example/issues?q=bug&state=closed#top

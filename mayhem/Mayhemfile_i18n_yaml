@@ -1,0 +1,9 @@
+project: savantenvs/LCUI
+target: i18n_yaml
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/i18n_yaml/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_i18n_yaml
+    libfuzzer: true
+    timeout: 5

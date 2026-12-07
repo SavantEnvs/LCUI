@@ -1,0 +1,9 @@
+project: savantenvs/LCUI
+target: router_location
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/router_location/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_router_location
+    libfuzzer: true
+    timeout: 5

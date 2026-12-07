@@ -1,0 +1,9 @@
+project: savantenvs/LCUI
+target: image_reader
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/image_reader/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_image_reader
+    libfuzzer: true
+    timeout: 5
